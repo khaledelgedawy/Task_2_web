@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background"></div>
+    <div class="login-card">
+        <div class="social-login">
+            <div class="social-icon facebook">f</div>
+            <div class="social-icon twitter">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
+                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                </svg>
+            </div>
+            <div class="social-icon linkedin">in</div>
+        </div>
+        
+        <form class="login-form">
+            <div class="input-group">
+                <input type="text" id="username" placeholder="User Name" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Enter Your Password" required>
+            </div>
+            
+            <div class="remember-me">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember Password</label>
+            </div>
+            
+            <button type="submit" class="login-button">Log In</button>
+        </form>
+    </div>
+</body>
+</html>
